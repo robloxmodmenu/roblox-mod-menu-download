@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://robloxmodmenu.github.io/roblox-mod-menu-download/sitemap.xml
